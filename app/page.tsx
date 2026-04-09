@@ -18,7 +18,8 @@ function LandingCard({ title }: { title: string }) {
   };
   return (
     <button
-      className="bg-white/90 rounded-2xl shadow-lg px-8 py-8 text-xl font-medium text-blue-800 hover:scale-105 hover:shadow-2xl transition-all border-2 border-blue-100 hover:border-blue-400 focus:outline-none focus:ring-2 focus:ring-blue-300 w-full min-h-30 flex items-center justify-center text-center"
+      className="bg-white/90 rounded-2xl shadow-lg px-4 sm:px-8 py-8 text-xl font-medium text-blue-800 hover:scale-105 hover:shadow-2xl transition-all border-2 border-blue-100 hover:border-blue-400 focus:outline-none focus:ring-2 focus:ring-blue-300 w-full min-h-30 flex items-center justify-center text-center"
+      style={{ marginLeft: 'auto', marginRight: 'auto' }}
       onClick={handleClick}
     >
       {title}
@@ -28,8 +29,7 @@ function LandingCard({ title }: { title: string }) {
 
 export default function LandingPage() {
   return (
-    <div className="w-full min-h-[500px] flex-1 flex flex-col bg-linear-to-br from-blue-50 to-blue-200">
-
+        <div className="w-full min-h-125 flex-1 flex flex-col bg-linear-to-br from-blue-50 to-blue-200 px-4 py-8 sm:px-8 sm:pt-8 md:px-12 md:pt-10">
       {/* Main Content */}
       <main className="flex-1 w-full flex flex-col items-stretch justify-center">
         <div className="w-full max-w-6xl mx-auto flex flex-col md:flex-row md:items-start md:gap-16 gap-8">
@@ -47,7 +47,6 @@ export default function LandingPage() {
           </div>
         </div>
       </main>
-
     </div>
   );
 }
